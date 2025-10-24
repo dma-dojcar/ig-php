@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+.insta-post {
+    width: 400px;
+    border: 1px solid #dbdbdb;
+    background-color: #000000;
+    border-radius: 5px;
+    padding:20px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.username {
+    font-weight: bold;
+    color:white;
+}
+
+.post-actions {
+    padding: 10px;
+}
+span{
+    color:white
+}
+body{
+    background-color: black;
+}
+
+.like-button {
+    color: #ed4956;
+    cursor: pointer;
+}
+
+.post-caption {
+    padding: 0 10px 10px;
+    color: #ffffff;
+}
+
+.post-caption span {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.left-menu{
+}
+
+.left-menu{
+    position:fixed;
+    float:left;
+}
+
+
+.footer {
+    position: fixed;
+    bottom: 0;
+    width: 5500%;
+    max-width: 500px;
+    background-color: #000;
+    border-top: 1px solid #c5c5c5;
+    border-left: 1px solid #c5c5c5;
+    border-right: 1px solid #c5c5c5;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 29px ;
+    padding-right: 5000px ;
+    padding-left: 5000px ;
+    z-index: 999;
+}
+
+.footer img {
+    width: 26px;
+    height: 26px;
+    filter: invert(1);
+    opacity: 0.8;
+}
+
+.footer img:hover {
+    opacity: 1;
+    cursor: pointer;
+}
