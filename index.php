@@ -78,7 +78,7 @@ $instagramPosts = [
 <div>
 <?php
 foreach ($instagramPosts as $post) {
-    echo '<div class="insta-post">';
+    echo '<div class="insta-posts">';
     echo '<div class="post-header">
         <div class="username">uzivatel123</div>
     </div>';
